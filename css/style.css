@@ -1,0 +1,754 @@
+/* fonts */
+@font-face {
+  font-family: 'Great Vibes';
+  src: url('../fonts/GreatVibes-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Old Money';
+  src: url('../fonts/OldMoneyBasicRegular.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('../fonts/Montserrat-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* globals.css */
+:root {
+  --font-great-vibes: 'Great Vibes', cursive;
+  --font-old-money: 'Old Money', serif;
+  --font-montserrat: 'Montserrat', sans-serif;
+
+  color-scheme: only light;
+  --red-accent: #AF0B0E;
+  --text-primary: #161616;
+  --background-beige: #F6F1EB;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+  min-height: 100vh;
+  background-color: var(--background-beige) !important;
+}
+
+body {
+  color: var(--text-primary);
+  font-family: var(--font-old-money);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.price,
+.phone-number,
+.amount,
+.servicePrice,
+.contactValue,
+.footerInfo span:last-child,
+[class*="price"],
+[class*="Price"],
+[class*="phone"],
+[class*="Phone"],
+[class*="amount"],
+[class*="Amount"],
+.montserrat {
+  font-family: var(--font-montserrat) !important;
+}
+
+.contactsInfo .contactValue,
+.footerInfo span:last-child {
+  font-family: var(--font-montserrat) !important;
+}
+
+div,
+section,
+header,
+footer,
+main,
+article,
+aside {
+  background-color: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.blur-circle {
+  position: fixed;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: var(--red-accent);
+  filter: blur(80px);
+  opacity: 1;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.blur-circle.left {
+  top: 15%;
+  left: -200px;
+}
+
+.blur-circle.right {
+  bottom: 2%;
+  right: -200px;
+}
+
+main,
+header,
+footer,
+section {
+  position: relative;
+  z-index: 1;
+}
+
+/* page.module.css starts here */
+.main {
+  width: 100%;
+}
+
+/* Хедер */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  max-width: 1280px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+}
+
+.logo {
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: var(--red-accent);
+  font-family: var(--font-montserrat);
+  letter-spacing: 0.2rem;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.navLink {
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-primary);
+  text-decoration: none;
+  font-family: var(--font-montserrat);
+  font-weight: 300;
+}
+
+.navLink:hover {
+  opacity: 0.8;
+}
+
+.navLinkPortfolio {
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--red-accent);
+  text-decoration: none;
+  border: 1px solid var(--red-accent);
+  border-radius: 30px;
+  padding: 0.5rem 1.5rem;
+  font-family: var(--font-montserrat);
+  font-weight: 400;
+}
+
+.navLinkPortfolio:hover {
+  background-color: var(--red-accent);
+  color: white;
+}
+
+.bookingButton {
+  padding: 0.5rem 1.5rem;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: white !important;
+  background-color: var(--red-accent);
+  text-decoration: none;
+  border-radius: 30px;
+  font-family: var(--font-montserrat);
+  font-weight: 400;
+  border: none;
+  cursor: pointer;
+}
+
+.bookingButton:hover {
+  opacity: 0.9;
+}
+
+/* ПЕРВЫЙ ЭКРАН */
+.heroSection {
+  padding: 2rem;
+  max-width: 1280px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+}
+
+.heroContainer {
+  width: 100%;
+}
+
+.heroContent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.heroTitle {
+  position: relative;
+  display: inline-block;
+  text-align: center;
+}
+
+.bigNumber {
+  font-family: var(--font-montserrat);
+  font-size: 22rem;
+  font-weight: 700;
+  color: var(--red-accent);
+  line-height: 0.6;
+  letter-spacing: -0.05em;
+  display: block;
+}
+
+.bigText {
+  font-family: var(--font-montserrat);
+  font-size: 10rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  text-transform: lowercase;
+  line-height: 0.7;
+  letter-spacing: 0.2em;
+  position: absolute;
+  bottom: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+/* О НАС */
+.aboutSection {
+  padding: 4rem 2rem;
+  max-width: 1280px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.aboutContainer {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.aboutLeft {
+  position: sticky;
+  top: 2rem;
+}
+
+.aboutTitle {
+  font-family: var(--font-montserrat);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--red-accent);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  margin: 0;
+}
+
+.aboutRight {
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+  align-items: end;
+}
+
+.aboutMainText {
+  font-family: var(--font-montserrat);
+  font-size: 0.8rem;
+  font-weight: 400;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+  max-width: 600px;
+}
+
+.aboutDescription {
+  font-family: var(--font-old-money);
+  font-size: 0.8rem;
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+}
+
+.aboutFeaturesInline {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 2rem;
+  font-family: var(--font-old-money);
+  font-size: 0.6rem;
+  color: var(--text-primary);
+}
+
+.aboutFeaturesInline span {
+  color: var(--red-accent);
+  margin-right: 0.25rem;
+  font-weight: 500;
+}
+
+.aboutImages {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1rem;
+
+}
+
+.aboutImagePlaceholder {
+  aspect-ratio: 1 / 1;
+  background-color: #e5e5e5;
+  width: 30rem;
+
+}
+
+/* Разделитель на всю ширину */
+.fullWidthStaticDivider {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  padding: 3rem 1.5rem;
+  background-color: transparent;
+  text-align: center;
+}
+
+.marqueeContent {
+  display: flex;
+  width: max-content;
+  animation: scrollText 80s linear infinite;
+  gap: 2rem;
+}
+
+.marqueeContent:hover {
+  animation-play-state: paused;
+}
+
+@keyframes scrollText {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.staticDividerContent {
+  font-family: var(--font-montserrat);
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--red-accent);
+  letter-spacing: 0.2rem;
+  text-transform: uppercase;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+}
+
+/* УСЛУГИ */
+.servicesSection {
+  padding: 4rem 2rem;
+  max-width: 1280px;
+  margin: 0 auto;
+  background-color: transparent;
+}
+
+.servicesContainer {
+  max-width: 100%;
+}
+
+.sectionTitle {
+  font-size: 1.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--red-accent);
+  margin-bottom: 2rem;
+  font-weight: 600;
+  font-family: var(--font-montserrat);
+}
+
+.servicesGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.serviceItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(175, 11, 14, 0.1);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  padding: 0.75rem 1rem;
+  margin: 0 -1rem;
+  border-radius: 8px;
+}
+
+.serviceName {
+  color: var(--text-primary);
+  font-family: var(--font-montserrat);
+  font-size: 1.2rem;
+}
+
+.servicePrice {
+  font-weight: 500;
+  color: var(--red-accent);
+  font-family: var(--font-montserrat) !important;
+  font-size: 1.2rem;
+}
+
+.serviceItem:hover {
+  background-color: rgba(175, 11, 14, 0.05);
+  transform: translateX(10px);
+}
+
+/* ПОРТФОЛИО */
+.portfolioSection {
+  padding: 4rem 2rem;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.portfolioGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.portfolioItem {
+  aspect-ratio: 1 / 1;
+  background-color: #e5e5e5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-primary);
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.portfolioItem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.portfolioButton {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.telegramLink {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border: 1px solid var(--red-accent);
+  color: var(--red-accent);
+  text-decoration: none;
+  border-radius: 30px;
+  font-family: var(--font-montserrat);
+  background-color: transparent;
+  transition: all 0.3s ease;
+}
+
+.telegramLink:hover {
+  background-color: var(--red-accent);
+  color: white;
+}
+
+/* МАСТЕР */
+.masterSection {
+  padding: 4rem 2rem;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.masterGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.masterImage {
+  aspect-ratio: 1 / 1;
+  background-color: #e5e5e5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-primary);
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.masterImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.masterName {
+  font-size: 1.25rem;
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+  font-family: var(--font-montserrat);
+}
+
+.masterText {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+  font-family: var(--font-montserrat);
+  line-height: 1.6;
+}
+
+/* КОНТАКТЫ */
+.contactsSection {
+  padding: 4rem 2rem;
+  background-color: transparent;
+}
+
+.contactsContainer {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.contactsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+
+.contactsInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.contactLabel {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.25rem;
+  color: var(--red-accent);
+  font-weight: 500;
+  font-family: var(--font-montserrat);
+}
+
+.contactValue {
+  color: var(--text-primary);
+  margin: 0;
+  font-family: var(--font-old-money);
+  font-size: 1.1rem;
+}
+
+.dikidiLink {
+  color: var(--red-accent);
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.contactsMap {
+  background-color: #e5e7eb;
+  height: 20rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-primary);
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.contactsMap>div {
+  width: 100%;
+  height: 100%;
+}
+
+.contactsButton {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.bookingBigButton {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  color: white !important;
+  background-color: var(--red-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  border-radius: 30px;
+  font-family: var(--font-montserrat);
+  border: none;
+  cursor: pointer;
+}
+
+.bookingBigButton:hover {
+  opacity: 0.9;
+}
+
+/* ФУТЕР */
+.footer {
+  padding: 3rem 2rem;
+  border-top: 1px solid rgba(175, 11, 14, 0.1);
+  background-color: transparent;
+}
+
+.footerContainer {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.footerContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.footerLogo {
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: var(--red-accent);
+  font-family: var(--font-montserrat);
+  letter-spacing: 0.2rem;
+}
+
+.footerInfo {
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  font-family: var(--font-montserrat);
+}
+
+.footerInfo span {
+  margin: 0 0.75rem;
+}
+
+.footerSocial {
+  display: flex;
+  gap: 1rem;
+}
+
+.socialLink {
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  text-decoration: none;
+  font-family: var(--font-montserrat) !important;
+}
+
+.socialLink:hover {
+  opacity: 0.75;
+}
+
+.footerLegal {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.75rem;
+  color: var(--text-primary);
+  font-family: var(--font-montserrat);
+}
+
+.footerLegal a {
+  color: var(--text-primary);
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+
+.footerLegal a:hover {
+  text-decoration: underline;
+}
+
+/* Animation classes - Completely Redone */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+  will-change: opacity, transform;
+}
+
+.animate-on-scroll.show {
+  opacity: 1 !important;
+  transform: translateY(0) scale(1) translateX(0) !important;
+}
+
+/* Specific overrides for variety */
+.animate-on-scroll.zoom-in {
+  transform: scale(0.95) translateY(20px);
+}
+
+.animate-on-scroll.slide-right {
+  transform: translateX(-30px);
+}
+
+.animate-on-scroll.slide-left {
+  transform: translateX(30px);
+}
+
+/* Ensure visibility if JS fails or for debugging */
+.no-js .animate-on-scroll {
+  opacity: 1;
+  transform: none;
+}

@@ -1,0 +1,229 @@
+/* css/media.css */
+
+/* Large screens (up to 1280px) */
+@media (max-width: 1280px) {
+  .header, .heroSection, .aboutSection, .servicesSection, .portfolioSection, .masterSection, .contactsSection, .footer {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+/* Laptops (up to 1024px) */
+@media (max-width: 1024px) {
+  .bigNumber {
+    font-size: 16rem;
+  }
+  
+  .bigText {
+    font-size: 7rem;
+    bottom: 5%;
+  }
+
+  .aboutContainer {
+    gap: 2rem;
+  }
+
+  .servicesGrid {
+    gap: 1rem;
+  }
+}
+
+/* Tablets (up to 768px) */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+  
+  .headerLeft {
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 100%;
+  }
+  
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+  
+  .bigNumber {
+    font-size: 12rem;
+  }
+  
+  .bigText {
+    font-size: 5rem;
+    bottom: 5%;
+  }
+  
+  .aboutContainer {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  
+  .aboutLeft {
+    position: static;
+    text-align: center;
+  }
+
+  .aboutRight {
+    align-items: center;
+    text-align: center;
+  }
+
+  .aboutMainText {
+    max-width: 100%;
+  }
+  
+  .aboutFeaturesInline {
+    flex-direction: column;
+    gap: 0.8rem;
+    align-items: center;
+  }
+  
+  .aboutImages {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .aboutImagePlaceholder {
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  .servicesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .serviceItem {
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .serviceName {
+    font-size: 1.1rem;
+  }
+
+  .servicePrice {
+    font-size: 1.1rem;
+    white-space: nowrap;
+  }
+  
+  .portfolioGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .masterGrid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    text-align: center;
+  }
+  
+  .contactsGrid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .contactsInfo {
+    align-items: center;
+    text-align: center;
+  }
+  
+  .footerContent {
+    flex-direction: column;
+    text-align: center;
+    gap: 1.5rem;
+  }
+  
+  .staticDividerContent {
+    font-size: 0.8rem;
+    letter-spacing: 0.1rem;
+    white-space: normal;
+    line-height: 1.5;
+    padding: 0 1rem;
+  }
+
+  .heroSection {
+    min-height: 50vh;
+  }
+
+  .fullWidthStaticDivider {
+    display: none !important;
+  }
+}
+
+/* Mobile landscape and smaller tablets (up to 576px) */
+@media (max-width: 576px) {
+  .bigNumber {
+    font-size: 9rem;
+  }
+  
+  .bigText {
+    font-size: 3.5rem;
+  }
+
+  .logo {
+    font-size: 1rem;
+  }
+  
+  .navLink, .navLinkPortfolio {
+    font-size: 0.8rem;
+  }
+
+  .serviceItem {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+  }
+
+  .servicePrice {
+    align-self: flex-start;
+  }
+}
+
+/* Mobile portrait (up to 480px) */
+@media (max-width: 480px) {
+  .bigNumber {
+    font-size: 7rem;
+  }
+  
+  .bigText {
+    font-size: 2.8rem;
+    bottom: 5%;
+  }
+  
+  .portfolioGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .contactsMap {
+    height: 15rem;
+  }
+
+  .heroSection {
+    min-height: 40vh;
+  }
+
+  .telegramLink, .bookingBigButton, .bookingButton {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.75rem;
+  }
+}
+
+/* Small mobile (up to 360px) */
+@media (max-width: 360px) {
+  .bigNumber {
+    font-size: 5.5rem;
+  }
+  
+  .bigText {
+    font-size: 2.2rem;
+  }
+
+  .nav {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
